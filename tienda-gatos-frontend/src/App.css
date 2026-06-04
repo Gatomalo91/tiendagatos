@@ -1,0 +1,33 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,600;0,800;1,400&display=swap');
+
+body {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  background-color: #FDFBF7; /* El color crema de fondo de la imagen */
+}
+
+/* Animaciones sutiles para los botones */
+.transition-all {
+  transition-property: all;
+  transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+  transition-duration: 300s;
+}
+/* Animación de giro para la ruleta */
+@keyframes girar-ruleta {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(3600deg); } /* Gira 10 vueltas completas */
+}
+
+.animar-giro {
+  animation: girar-ruleta 4s cubic-bezier(0.25, 0.1, 0.25, 1) forwards;
+}
+
+/* Estilo para los segmentos triangulares de la ruleta */
+.segmento-ruleta {
+  position: absolute;
+  width: 50%;
+  height: 50%;
+  left: 50%;
+  top: 50%;
+  transform-origin: 0% 0%;
+  clip-path: polygon(0 0, 100% 0, 70% 100%);
+}
